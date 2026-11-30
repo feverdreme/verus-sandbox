@@ -9,7 +9,10 @@ Needs Rust, Docker (on a Mac, `colima start`), and either an API key or a logged
 ```sh
 ./build.sh                # builds the vsb:local image on the current Docker context
 cargo build --release
+ln -sf "$PWD/target/release/vsb" ~/.local/bin/vsb   # optional: put vsb on PATH
 ```
+
+Agents can load the `verus-sandbox` skill in [.agents/skills](.agents/skills/verus-sandbox/SKILL.md) (linked from `.claude/skills` for Claude Code).
 
 ## Run
 
